@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep images and style.css in the same folder. Five HTML pages; no JavaScript. Google Fonts load online with local fallback fonts. Project images extracted from original PDF and supplied covers. Some PDF images include original screenshot interface. No AI-generated artwork used.
